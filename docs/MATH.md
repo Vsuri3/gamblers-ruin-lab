@@ -14,7 +14,7 @@ No strategy bets more than it has or more than it needs, so every game ends *exa
 
 Bet a fixed amount $b$ every time. Count money in bets: you start $i = (S-R)/b$ bets above ruin, and the target is $N = (T-R)/b$ bets above it. Let $h_i$ be the chance of reaching the target from $i$. Looking one bet ahead,
 
-$$h_i = p\,h_{i+1} + q\,h_{i-1}, \qquad h_0 = 0,\quad h_N = 1.$$
+$$h_i = p\thinspace h_{i+1} + q\thinspace h_{i-1}, \qquad h_0 = 0,\quad h_N = 1.$$
 
 Rearranged, $h_{i+1} - h_i = \frac qp (h_i - h_{i-1})$, so each step up is worth $r = q/p$ times the one before. Adding up a geometric series gives
 
@@ -44,7 +44,7 @@ The betting rule does not appear anywhere. Flat bets, the Martingale and bold pl
 
 If $p < 1/2$, every dollar bet loses $q - p$ dollars on average. Following section 3 with that drift included,
 
-$$S - E[\text{final money}] = (q - p)\,E[\text{total money bet}].$$
+$$S - E[\text{final money}] = (q - p)\thinspace E[\text{total money bet}].$$
 
 So the less you bet in total, the better you do. Not playing is best. If you *must* try to reach the target, you want to get there with as little betting as possible, which means bold play: bet everything, or just enough to finish. Dubins and Savage proved that this is optimal for games like this one.
 
@@ -54,7 +54,7 @@ From \$1,000 bold play is a single bet, so the chance is $p$. The solver confirm
 
 Start at $b$ and double after every loss. After $k$ losses in a row you have lost
 
-$$b + 2b + 4b + \dots + 2^{k-1}b = (2^k - 1)\,b,$$
+$$b + 2b + 4b + \dots + 2^{k-1}b = (2^k - 1)\thinspace b,$$
 
 and the next win gets it all back, plus $b$. The cost grows exponentially while the reward stays at $b$.
 
@@ -107,7 +107,7 @@ Section 2 only covers flat bets. For the others, notice that the next bet depend
 
 [`solve()`](../src/ruin/exact.py) starts from $(S, \text{no loss yet})$ and follows both results of every bet until no new states turn up. With states numbered $1, \dots, m$ and $P$ the matrix of chances of moving between unfinished states,
 
-$$(I - P)\,h = t, \qquad (I - P)\,d = \mathbf 1,$$
+$$(I - P)\thinspace h = t, \qquad (I - P)\thinspace d = \mathbf 1,$$
 
 where $t_i$ is the chance that the next bet reaches the target, $h$ is the chance of getting there and $d$ is the average number of bets. Both come from one call to `np.linalg.solve`.
 
