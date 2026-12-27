@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 480" role="img" aria-label="In a fair game, every strategy has the same chance" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <rect width="860" height="480" fill="#ffffff"/>
+  <text x="32.0" y="40.0" font-size="19" fill="#191919" text-anchor="start" font-weight="600">In a fair game, every strategy has the same chance</text>
+  <text x="32.0" y="63.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Chance of turning $1,000 into $2,000 before going broke. Lines: exact. Dots: 50,000 simulated gamblers.</text>
+  <line x1="72.0" y1="416.0" x2="700.0" y2="416.0" stroke="#c2c2c2" stroke-width="1"/>
+  <text x="62.0" y="420.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">0%</text>
+  <line x1="72.0" y1="335.0" x2="700.0" y2="335.0" stroke="#e7e7e7" stroke-width="1"/>
+  <text x="62.0" y="339.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">25%</text>
+  <line x1="72.0" y1="254.0" x2="700.0" y2="254.0" stroke="#e7e7e7" stroke-width="1"/>
+  <text x="62.0" y="258.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">50%</text>
+  <line x1="72.0" y1="173.0" x2="700.0" y2="173.0" stroke="#e7e7e7" stroke-width="1"/>
+  <text x="62.0" y="177.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">75%</text>
+  <line x1="72.0" y1="92.0" x2="700.0" y2="92.0" stroke="#e7e7e7" stroke-width="1"/>
+  <text x="62.0" y="96.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">100%</text>
+  <text x="72.0" y="438.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">44%</text>
+  <text x="176.7" y="438.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">46%</text>
+  <text x="281.3" y="438.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">48%</text>
+  <text x="386.0" y="438.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">50%</text>
+  <text x="490.7" y="438.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">52%</text>
+  <text x="595.3" y="438.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">54%</text>
+  <text x="700.0" y="438.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">56%</text>
+  <text x="386.0" y="462.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">Chance of winning each bet</text>
+  <line x1="386.0" y1="416.0" x2="386.0" y2="92.0" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <path d="M412.2,130.6 L418.2,117.6 L424.2,109.0 L430.2,103.4 L436.2,99.8 L442.1,97.6 L448.1,96.1 L454.1,95.1 L460.1,94.4 L466.1,93.9 L472.1,93.5 L478.1,93.3 L484.1,93.0 L490.1,92.9 L496.1,92.7 L502.1,92.6 L508.1,92.5 L514.1,92.5 L520.1,92.4 L526.1,92.4 L532.1,92.3 L538.1,92.3 L544.1,92.2 L550.1,92.2 L556.1,92.2 L562.1,92.2 L568.1,92.2 L574.1,92.1 L580.1,92.1 L586.1,92.1 L592.1,92.1 L598.1,92.1 L604.1,92.1 L610.1,92.1 L616.0,92.1 L622.0,92.1 L628.0,92.1 L634.0,92.1 L640.0,92.1 L646.0,92.1 L652.0,92.1 L658.0,92.0 L664.0,92.0 L670.0,92.0 L676.0,92.0 L682.0,92.0 L688.0,92.0 L694.0,92.0 L700.0,92.0" fill="none" stroke="#0f8a5f" stroke-width="2" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="438.3" cy="99.1" r="5" fill="#0f8a5f" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="543.0" cy="92.3" r="5" fill="#0f8a5f" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="647.7" cy="92.1" r="5" fill="#0f8a5f" stroke="#ffffff" stroke-width="2"/>
+  <text x="712.0" y="84.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Half Kelly</text>
+  <path d="M72.0,413.4 L85.1,412.8 L98.2,412.1 L111.3,411.3 L124.3,410.2 L137.4,409.0 L150.5,407.5 L163.6,405.6 L176.7,403.4 L189.8,400.7 L202.8,397.5 L215.9,393.7 L229.0,389.1 L242.1,383.7 L255.2,377.4 L268.3,370.1 L281.3,361.6 L294.4,351.9 L307.5,341.0 L320.6,328.9 L333.7,315.6 L346.8,301.2 L359.8,286.0 L372.9,270.1 L386.0,254.0 L399.1,237.9 L412.2,222.0 L425.3,206.8 L438.3,192.4 L451.4,179.1 L464.5,167.0 L477.6,156.1 L490.7,146.4 L503.8,137.9 L516.8,130.6 L529.9,124.3 L543.0,118.9 L556.1,114.3 L569.2,110.5 L582.3,107.3 L595.3,104.6 L608.4,102.4 L621.5,100.5 L634.6,99.0 L647.7,97.8 L660.7,96.7 L673.8,95.9 L686.9,95.2 L700.0,94.6" fill="none" stroke="#257de0" stroke-width="2" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="124.3" cy="410.3" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="229.0" cy="389.1" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="333.7" cy="316.3" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="438.3" cy="193.7" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="543.0" cy="119.6" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="647.7" cy="97.9" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+  <text x="712.0" y="106.6" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Flat bets</text>
+  <path d="M72.0,328.6 L85.1,325.8 L98.2,322.9 L111.3,320.0 L124.3,317.0 L137.4,314.1 L150.5,311.0 L163.6,308.0 L176.7,304.9 L189.8,301.9 L202.8,298.7 L215.9,295.6 L229.0,292.5 L242.1,289.3 L255.2,286.1 L268.3,282.9 L281.3,279.7 L294.4,276.5 L307.5,273.3 L320.6,270.1 L333.7,266.9 L346.8,263.6 L359.8,260.4 L372.9,257.2 L386.0,254.0 L399.1,250.8 L412.2,247.6 L425.3,244.4 L438.3,241.3 L451.4,238.1 L464.5,235.0 L477.6,231.9 L490.7,228.8 L503.8,225.8 L516.8,222.7 L529.9,219.7 L543.0,216.8 L556.1,213.8 L569.2,210.9 L582.3,208.0 L595.3,205.2 L608.4,202.3 L621.5,199.5 L634.6,196.8 L647.7,194.1 L660.7,191.4 L673.8,188.8 L686.9,186.2 L700.0,183.6" fill="none" stroke="#d2540a" stroke-width="2" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="124.3" cy="317.3" r="5" fill="#d2540a" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="229.0" cy="292.7" r="5" fill="#d2540a" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="333.7" cy="267.1" r="5" fill="#d2540a" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="438.3" cy="241.2" r="5" fill="#d2540a" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="543.0" cy="216.4" r="5" fill="#d2540a" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="647.7" cy="193.7" r="5" fill="#d2540a" stroke="#ffffff" stroke-width="2"/>
+  <text x="712.0" y="188.6" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Martingale</text>
+  <path d="M72.0,273.4 L85.1,272.6 L98.2,271.8 L111.3,271.0 L124.3,270.2 L137.4,269.4 L150.5,268.6 L163.6,267.8 L176.7,267.0 L189.8,266.1 L202.8,265.3 L215.9,264.5 L229.0,263.7 L242.1,262.9 L255.2,262.1 L268.3,261.3 L281.3,260.5 L294.4,259.7 L307.5,258.9 L320.6,258.0 L333.7,257.2 L346.8,256.4 L359.8,255.6 L372.9,254.8 L386.0,254.0 L399.1,253.2 L412.2,252.4 L425.3,251.6 L438.3,250.8 L451.4,249.9 L464.5,249.1 L477.6,248.3 L490.7,247.5 L503.8,246.7 L516.8,245.9 L529.9,245.1 L543.0,244.3 L556.1,243.5 L569.2,242.7 L582.3,241.8 L595.3,241.0 L608.4,240.2 L621.5,239.4 L634.6,238.6 L647.7,237.8 L660.7,237.0 L673.8,236.2 L686.9,235.4 L700.0,234.6" fill="none" stroke="#8a1f6e" stroke-width="2" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="124.3" cy="269.8" r="5" fill="#8a1f6e" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="229.0" cy="263.0" r="5" fill="#8a1f6e" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="333.7" cy="256.8" r="5" fill="#8a1f6e" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="438.3" cy="250.4" r="5" fill="#8a1f6e" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="543.0" cy="243.9" r="5" fill="#8a1f6e" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="647.7" cy="237.2" r="5" fill="#8a1f6e" stroke="#ffffff" stroke-width="2"/>
+  <text x="712.0" y="239.6" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Bold play</text>
+  <text x="376.0" y="114.7" font-size="14" fill="#191919" text-anchor="end" font-weight="600">Fair coin: 50%</text>
+  <text x="376.0" y="132.7" font-size="12" fill="#666666" text-anchor="end" font-weight="400">whatever you do</text>
+</svg>

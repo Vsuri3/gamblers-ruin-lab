@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Report: theory vs simulation", "type": "shell", "command": "make report",
+      "group": { "kind": "build", "isDefault": true }, "problemMatcher": ["$gcc"] },
+    { "label": "Run tests", "type": "shell", "command": "make test",
+      "group": { "kind": "test", "isDefault": true }, "problemMatcher": ["$gcc"] },
+    { "label": "Race: same luck for everybody", "type": "shell", "command": "make race", "problemMatcher": [] },
+    { "label": "Kelly sweep", "type": "shell", "command": "make kelly", "problemMatcher": [] },
+    { "label": "Regenerate figures", "type": "shell", "command": "make figures", "problemMatcher": [] },
+    { "label": "Python vs C++", "type": "shell", "command": "PYTHONPATH=src .venv/bin/python examples/python_vs_cpp.py", "problemMatcher": [] }
+  ]
+}
